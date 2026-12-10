@@ -20,3 +20,13 @@ Uning pastidan funksiya yaratiladi ekan.
 
 - `/docs` ga kirganda 200 chiqdi, chunki biz o'qiyapmiz.
 - Metod POST bo'lsa, bu yaratish degani, ya'ni 201 POST bilan bog'liq.
+- So'rov aybdor, "topilmadi" degani 404.
+
+## 5. `in`
+
+`in` — "ichida" degan ma'noda. `if task_id in tasks` — bu yerda `task_id` degan narsa `tasks` ichida yo'q-ku.
+
+## 6. List, indeks va `-1`
+
+- Agar bironta foydalanuvchini o'chirsak, uning raqami pastga tushib qoladi-ku.
+- `append` bo'lgani uchun unga bildirib qo'yish, ya'ni u indeks bilan hisobga olgani uchun `-1` qilib qo'shyapmiz.
