@@ -30,3 +30,11 @@ Uning pastidan funksiya yaratiladi ekan.
 
 - Agar bironta foydalanuvchini o'chirsak, uning raqami pastga tushib qoladi-ku.
 - `append` bo'lgani uchun unga bildirib qo'yish, ya'ni u indeks bilan hisobga olgani uchun `-1` qilib qo'shyapmiz.
+
+## 7. Qiymat qayerdan olinadi
+
+Manzildan olinadi, agar manzilda `{}` bo'lsa. Tanadan (JSON) olinadi, agar turi qolip bo'lsa.
+
+## 8. List qayerda yashaydi
+
+Server qayta ishga tushsa, list yo'qoladi, chunki xotirada saqlangan.
